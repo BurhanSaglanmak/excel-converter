@@ -1,0 +1,18 @@
+{
+  "name": "excel",
+  "version": "1.0.0",
+  "main": "index.js",
+"scripts": {
+  "start": "node main.js",
+  "json": "node main.js json",
+  "csv": "node main.js csv",
+  "xlsx": "node main.js xlsx"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}
